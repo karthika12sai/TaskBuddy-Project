@@ -29,7 +29,7 @@ const clearTasks = () =>{
 }
  
 return (
-    <div className='App'>
+    <div className='box'>
       <header>
         <h1 className='title'>TaskBuddy</h1>
         <p className='tagline'>You Friendly Task Manager</p>

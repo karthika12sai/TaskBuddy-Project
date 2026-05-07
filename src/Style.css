@@ -1,4 +1,23 @@
 body{
     margin: 0;
     padding: 0;
+    margin-top: 40px;
+    font-size: 20px;
+    text-align: center;
+
 }
+.box{
+    width: 40%;
+    height: 500px;
+    margin-top: 10px;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: aqua;
+    color: black;
+    border: 2px solid black;
+    margin-left: 70px;
+    font-size: 20px;
+    text-align: center;
+
+}
+
